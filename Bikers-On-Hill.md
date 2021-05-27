@@ -1,0 +1,3 @@
+<h2>The one thing that new riders fear the most, and that experienced riders appreciate the most as the best way to really make a connection with the land and the people, is motorcycle breakdowns.</h2>
+
+For me, they’re usually just small blips on the road. As a custom motorcycle builder, I maintain my bikes so that breakdowns happen very rarely, but an occasional flat tire just isn’t something you can avoid entirely. And a flat tire in a tiny nameless Peruvian village was precisely what made me stop and chat to local kids on a school break as I was fixing my punctured tube.
